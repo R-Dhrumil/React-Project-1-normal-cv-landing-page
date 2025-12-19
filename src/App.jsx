@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { FiArrowDown, FiMenu } from "react-icons/fi";
 import { FiMinimize2 } from "react-icons/fi";
 import { FiArrowUpRight } from "react-icons/fi";
+import logo from './assets/logo.png'
+import img from './assets/img.png'
 
 import "./App.css";
 
@@ -16,7 +18,7 @@ const App = () => {
             <div className="flex flex-row gap-5 items-center">
               <a href="#">
                 <img
-                  src="src/assets/logo.png"
+                  src={logo}
                   alt=""
                   className="h-[2.5rem] sm:h-[3rem] md:h-[2.5rem] w-auto "
                 />
@@ -118,7 +120,7 @@ const App = () => {
             </div>
           </div>
           <div id="img" className="justify-self-end object-center h-full w-fit">
-            <img src="src/assets/img.png" alt="" className="h-full w-full" />
+            <img src={img} alt="" className="h-full w-full" />
           </div>
         </main>
       </div>
